@@ -15,8 +15,7 @@ Creating a Dashboard
 
 After developing worksheets with filters, parameters, and drilldowns the developer can organize them into a dashboard for end users to view the data as one body of work. This information can be used in reporting, meetings, analysis, and beyond. The visualization are eye catching and draw the attention of the user making the information fun and interesting to consume. 
 
-![image](https://github.com/KayeCarto/BIDD330_Spring2024/assets/165860592/9ca4edb4-caee-4248-89a2-1e2c91422c28)
- 
+![image](https://github.com/KayeCarto/BIDD330_Spring2024/assets/165860592/fdd8dc70-72df-4fd9-a01c-694bc7c1e70f) 
  
 Summary
 Creating reports in Tableau can range from basic to detailed and complex. It is all dependent on the questions being asked and skill level of the developer.   
